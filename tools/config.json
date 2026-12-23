@@ -1,0 +1,33 @@
+{
+ "n": 3994,
+ "name": "Wealth & Inheritance Guide",
+ "function": "interactive guide to family wealth & inheritance with worked examples, common traps and frequently asked questions",
+ "palette": "#fdba74",
+ "layout": "split",
+ "port": 39940,
+ "defaults": [
+  1000.0,
+  0.75,
+  12.0,
+  10.0
+ ],
+ "result": [
+  1093.81,
+  93.81,
+  120.0,
+  1090.0
+ ],
+ "inputs": [
+  "Worked example amount",
+  "Monthly rate in the example (%)",
+  "Months in the example",
+  "Monthly fee in the example"
+ ],
+ "outputs": [
+  "Example final amount (compound)",
+  "Interest part of the example",
+  "Fees over the example",
+  "Simple-interest comparison"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 66 A46 46 0 0 1 106 66 #fdba7496 56 84 56 74 66 #fdba7464 56 52 56 42 66 #fdba7432 56 22 56 14 66Z\" fill=\"#fdba74\"/><path d=\"M60 20 V92 A12 12 0 0 0 84 92\" fill=\"none\" stroke=\"#fdba74\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
