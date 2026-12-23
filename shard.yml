@@ -1,0 +1,10 @@
+name: ara3994
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Wealth & Inheritance Guide — interactive guide to family wealth & inheritance with worked examples, common traps and frequently asked questions (ARA 3994, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3994:
+    main: src/main.cr
